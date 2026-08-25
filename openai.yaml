@@ -1,0 +1,4 @@
+interface:
+  display_name: "中文 AI 表演指导"
+  short_description: "为 AI 视频设计自然可信的全中文角色表演与动作层"
+  default_prompt: "使用 $acting 为这个角色或场景编写全中文表演指导。"
